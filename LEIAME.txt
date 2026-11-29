@@ -1,0 +1,34 @@
+GCC1625 - Trabalho 03: Inferencia Estatistica
+
+Ambiente
+--------
+Requer Python 3.10 ou superior. Instale as bibliotecas na raiz da entrega:
+
+    python -m pip install -r requirements.txt
+
+Disponibilize os dados fornecidos pelo professor, sem inclui-los na entrega:
+
+    data/bootstrap/tempos_api.csv
+    data/permutation/algoritmos.csv
+    data/regressao/imoveis.csv
+
+Execucao
+--------
+Execute cada questao separadamente a partir da raiz:
+
+    python q1_bootstrap.py
+    python q2_permutacao.py
+    python q3_regressao.py
+
+Os scripts nao solicitam entrada, nao acessam a Internet e salvam os JSONs e
+graficos PNG correspondentes em resultados/. Todos usam a semente 1625 para
+etapas aleatorias e podem ser executados independentemente.
+
+Video
+-----
+Link nao listado do YouTube: PREENCHER
+
+Minutagem inicial:
+Q1 - PREENCHER
+Q2 - PREENCHER
+Q3 - PREENCHER
