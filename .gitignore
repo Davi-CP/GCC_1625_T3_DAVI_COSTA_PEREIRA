@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados fornecidos pelo professor
+*.csv
+*.xlsx
+*.xls
+
+# Imagens geradas pelos scripts
+*.png
