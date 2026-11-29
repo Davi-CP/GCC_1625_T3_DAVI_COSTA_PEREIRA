@@ -1,0 +1,18 @@
+{
+  "n_a": 30,
+  "n_b": 30,
+  "statistic_name": "diferença de medianas (A - B)",
+  "observed_statistic": 4.8700000000000045,
+  "permutations": 10000,
+  "permutation_pvalue": 0.008999100089991,
+  "permutation_null_mean": -0.02007449999999997,
+  "welch_t_statistic": 3.717809481071938,
+  "welch_df": 57.55432713798163,
+  "welch_pvalue": 0.0004571801577646334,
+  "alpha": 0.05,
+  "decision": "rejeitar H0",
+  "hypotheses": {
+    "null": "As distribuições dos tempos dos algoritmos são iguais.",
+    "alternative": "As distribuições dos tempos dos algoritmos diferem."
+  }
+}

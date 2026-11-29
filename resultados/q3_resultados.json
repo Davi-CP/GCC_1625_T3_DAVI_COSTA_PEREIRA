@@ -1,0 +1,130 @@
+{
+  "n": 240,
+  "simple_model": {
+    "n": 240,
+    "coefficients": {
+      "const": 32.6372938296864,
+      "area": 7.321315403135311
+    },
+    "standard_errors": {
+      "const": 23.469277210886144,
+      "area": 0.27260276189731913
+    },
+    "test_statistics": {
+      "const": 1.390639069811136,
+      "area": 26.857084470380457
+    },
+    "p_values": {
+      "const": 0.16563380950782894,
+      "area": 5.4254714468880905e-74
+    },
+    "r_squared": 0.7519032011663243,
+    "adjusted_r_squared": 0.750860777641813,
+    "regression_standard_error": 107.7045873809219,
+    "f_statistic": 721.3029862491511,
+    "f_pvalue": 5.4254714468880905e-74,
+    "residual_degrees_of_freedom": 238.0
+  },
+  "multiple_model": {
+    "n": 240,
+    "coefficients": {
+      "const": 169.3107634147807,
+      "area": 5.55247845125748,
+      "quartos": 20.453282617254352,
+      "banheiros": 59.295153930522716,
+      "idade": -2.2799493556933483,
+      "distancia_centro": -16.507773284774323
+    },
+    "standard_errors": {
+      "const": 21.616088924305974,
+      "area": 0.29892705285433024,
+      "quartos": 7.030879786878254,
+      "banheiros": 8.2936864106116,
+      "idade": 0.4819103122190193,
+      "distancia_centro": 1.0916669464062758
+    },
+    "test_statistics": {
+      "const": 7.832627077343352,
+      "area": 18.574693719551878,
+      "quartos": 2.9090644751779653,
+      "banheiros": 7.149432832986763,
+      "idade": -4.731065714686665,
+      "distancia_centro": -15.121620508083767
+    },
+    "p_values": {
+      "const": 1.6603220220683993e-13,
+      "area": 6.18340884590327e-48,
+      "quartos": 0.0039742782998227,
+      "banheiros": 1.104253396290725e-11,
+      "idade": 3.864497214562228e-06,
+      "distancia_centro": 1.699306053073759e-36
+    },
+    "r_squared": 0.8916480549548714,
+    "adjusted_r_squared": 0.8893328424539071,
+    "regression_standard_error": 71.78315239384214,
+    "f_statistic": 385.12579496849656,
+    "f_pvalue": 9.714473611557012e-111,
+    "residual_degrees_of_freedom": 234.0
+  },
+  "simple_slope_ci95": [
+    6.784292997298743,
+    7.858337808971879
+  ],
+  "simple_exploration": {
+    "sample_covariance_price_area": 4781.884863145046,
+    "pearson_correlation_price_area": 0.8671235212853614
+  },
+  "prediction_area80": {
+    "area": 80.0,
+    "expected_mean": 618.3425260805113,
+    "mean_ci95": [
+      604.5944028715787,
+      632.090649289444
+    ],
+    "prediction_interval95": [
+      405.72153429964214,
+      830.9635178613805
+    ]
+  },
+  "simple_diagnostics": {
+    "breusch_pagan_lm": 0.3138119537267059,
+    "breusch_pagan_lm_pvalue": 0.5753503843290189,
+    "breusch_pagan_f": 0.311604292244558,
+    "breusch_pagan_f_pvalue": 0.5772221322076913,
+    "studentized_residuals_abs_max": 2.3576657962260565,
+    "observations_abs_studentized_residual_over_3": 0,
+    "predictors": [
+      "area"
+    ]
+  },
+  "multiple_diagnostics": {
+    "breusch_pagan_lm": 19.969768822946044,
+    "breusch_pagan_lm_pvalue": 0.0012661605319773204,
+    "breusch_pagan_f": 4.2475307866301035,
+    "breusch_pagan_f_pvalue": 0.001025220576555156,
+    "studentized_residuals_abs_max": 2.1736619954470155,
+    "observations_abs_studentized_residual_over_3": 0,
+    "predictors": [
+      "area",
+      "quartos",
+      "banheiros",
+      "idade",
+      "distancia_centro"
+    ]
+  },
+  "vif": {
+    "area": 2.7070313588943824,
+    "quartos": 2.0078666860301833,
+    "banheiros": 1.6013847014889477,
+    "idade": 1.0520684054962866,
+    "distancia_centro": 1.0482786168887774
+  },
+  "model_comparison": {
+    "simple_r_squared": 0.7519032011663243,
+    "multiple_r_squared": 0.8916480549548714,
+    "simple_adjusted_r_squared": 0.750860777641813,
+    "multiple_adjusted_r_squared": 0.8893328424539071,
+    "simple_area_coefficient": 7.321315403135311,
+    "multiple_area_coefficient": 5.55247845125748
+  }
+}

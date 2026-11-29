@@ -13,7 +13,17 @@ import pandas as pd
 
 
 ROOT = Path(__file__).resolve().parent
-DATA_PATH = ROOT / "data" / "bootstrap" / "tempos_api.csv"
+DATA_PATH = next(
+    (
+        path
+        for path in (
+            ROOT / "data" / "bootstrap" / "tempos_api.csv",
+            ROOT / "data" / "tempos_api.csv",
+        )
+        if path.is_file()
+    ),
+    ROOT / "data" / "bootstrap" / "tempos_api.csv",
+)
 OUTPUT_DIR = ROOT / "resultados"
 BOOTSTRAP_REPLICATIONS = 10_000
 SEED = 1625

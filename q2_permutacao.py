@@ -14,7 +14,17 @@ from scipy import stats
 
 
 ROOT = Path(__file__).resolve().parent
-DATA_PATH = ROOT / "data" / "permutation" / "algoritmos.csv"
+DATA_PATH = next(
+    (
+        path
+        for path in (
+            ROOT / "data" / "permutation" / "algoritmos.csv",
+            ROOT / "data" / "algoritmos.csv",
+        )
+        if path.is_file()
+    ),
+    ROOT / "data" / "permutation" / "algoritmos.csv",
+)
 OUTPUT_DIR = ROOT / "resultados"
 PERMUTATIONS = 10_000
 SEED = 1625
@@ -28,14 +38,17 @@ def load_groups() -> tuple[np.ndarray, np.ndarray]:
             "Disponibilize os dados em data/permutation/algoritmos.csv."
         )
     frame = pd.read_csv(DATA_PATH)
-    required = {"algoritmo", "tempo"}
+    required = {"algoritmo"}
+    time_column = "tempo_ms" if "tempo_ms" in frame.columns else "tempo"
+    required.add(time_column)
     if not required.issubset(frame.columns):
         raise ValueError(
             "O CSV deve conter as colunas 'algoritmo' e 'tempo'; "
             f"colunas encontradas: {list(frame.columns)}."
         )
 
-    frame = frame.loc[:, ["algoritmo", "tempo"]].copy()
+    frame = frame.loc[:, ["algoritmo", time_column]].copy()
+    frame = frame.rename(columns={time_column: "tempo"})
     frame["algoritmo"] = frame["algoritmo"].astype(str).str.strip().str.upper()
     frame["tempo"] = pd.to_numeric(frame["tempo"], errors="coerce")
     frame = frame.dropna(subset=["tempo"])

@@ -16,7 +16,17 @@ from statsmodels.stats.outliers_influence import variance_inflation_factor
 
 
 ROOT = Path(__file__).resolve().parent
-DATA_PATH = ROOT / "data" / "regressao" / "imoveis.csv"
+DATA_PATH = next(
+    (
+        path
+        for path in (
+            ROOT / "data" / "regressao" / "imoveis.csv",
+            ROOT / "data" / "imoveis.csv",
+        )
+        if path.is_file()
+    ),
+    ROOT / "data" / "regressao" / "imoveis.csv",
+)
 OUTPUT_DIR = ROOT / "resultados"
 MULTIPLE_PREDICTORS = [
     "area",
